@@ -1,0 +1,8 @@
+name: "video_subtitles"
+title: "Video Subtitles"
+description: "Create timed subtitles for a video, in the spoken language or translated, and deliver an SRT file, a burned-in version, or both, with the styling checked on sample frames."
+category: "Media"
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active

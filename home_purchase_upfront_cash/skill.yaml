@@ -1,0 +1,11 @@
+name: "home_purchase_upfront_cash"
+title: "Home Purchase Upfront Cash"
+description: "Check the upfront cash a home purchase needs before judging affordability or advising on negotiation and advances, and use it alongside financial planning for a property bought with a loan."
+category: "Finance"
+include_in_prompt: false
+amends:
+  skill: financial_planning
+  reviewed_revision: cfb8d9c7c68ed1805c5a05a1975c08ec3f06882a2d84bb7fa4ac56a43e8bbf0c
+skill_improvement:
+  managed: true
+  status: active

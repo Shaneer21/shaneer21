@@ -1,0 +1,8 @@
+name: "stylized_photo_poster"
+title: "Stylized Photo Poster"
+description: "Turn a user's photo into a stylized movie poster, card or scene with title and credit text, and use it before generating or editing any such image so only the wanted words, names and script appear."
+category: "Creation"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

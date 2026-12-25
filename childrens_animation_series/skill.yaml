@@ -1,0 +1,8 @@
+name: "childrens_animation_series"
+title: "Children's Animation Series"
+description: "Create recurring-character children's animation episodes and short bilingual reels with consistent designs, childlike voices, correct speaker movement, colourful title thumbnails and verified publishing, and use it whenever designing characters, adapting a reference video, storyboarding, generating episode video, making thumbnails or uploading an episode."
+category: "Creation"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

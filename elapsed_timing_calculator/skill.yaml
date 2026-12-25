@@ -1,0 +1,8 @@
+name: "elapsed_timing_calculator"
+title: "Elapsed Timing Calculator"
+description: "Work out or build a calculator for elapsed time from start and finish timestamps in the user's own notation, and use it whenever seconds may wrap into the next minute or hour."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

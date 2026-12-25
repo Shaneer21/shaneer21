@@ -1,0 +1,8 @@
+name: "generated_video_limits"
+title: "Generated Video Limits and Queues"
+description: "Plan generated-video requests around a known generation limit and queued remakes, and use it before promising or attempting any animated video, greeting or episode scene."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

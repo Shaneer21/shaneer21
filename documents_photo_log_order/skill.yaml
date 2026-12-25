@@ -1,0 +1,11 @@
+name: "documents_photo_log_order"
+title: "Photo Log One Page"
+description: "Combine photos or screenshots of a timestamped log into one page in true chronological order with every result field kept, and use it alongside documents whenever several log images become a single page or PDF."
+category: "Work and knowledge"
+include_in_prompt: false
+amends:
+  skill: documents
+  reviewed_revision: 5ff5d4f4611653e73d6d93b46f993a0380c98199f7482515854f4568a38a3a99
+skill_improvement:
+  managed: true
+  status: active
